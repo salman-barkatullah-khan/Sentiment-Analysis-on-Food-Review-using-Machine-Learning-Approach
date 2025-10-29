@@ -189,14 +189,3 @@ Create a `requirements.txt` using `pip freeze` after installing desired versions
 * Use data augmentation and class balancing techniques.
 * Hyperparameter optimization with more exhaustive search (Bayesian optimization).
 * Deploy the best model as a REST API for real-time sentiment prediction.
-
----
-
-## Contact
-
-For questions or collaboration: `your-email@example.com` (replace with your contact).
-
----
-
-*README generated to capture the project steps, experiments and results for the `Sentiment-Analysis-on-Food-Review-using-Machine-Learning-Approach` project.*
-
